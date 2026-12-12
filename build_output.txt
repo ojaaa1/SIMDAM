@@ -1,0 +1,64 @@
+▲ Next.js 16.5.1 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.mjs took 1453ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 35.9s
+  Running TypeScript ...
+  Finished TypeScript in 36ms ...
+  Collecting page data using 1 worker ...
+  Generating static pages using 1 worker (0/21) ...
+  Generating static pages using 1 worker (5/21) 
+⨯ useSearchParams() should be wrapped in a suspense boundary at page "/login". Read more: https://nextjs.org/docs/messages/missing-suspense-with-csr-bailout
+    at nS (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:70147)
+    at Object.use (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:74616)
+    at t.use (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:192391)
+    at Object.o (C:\Users\USER\paas-dashboard\.next\server\chunks\ssr\node_modules_next_0vxv68c0rejby._.js:1:15699)
+    at q (C:\Users\USER\paas-dashboard\.next\server\chunks\ssr\node_modules_next_0vxv68c0rejby._.js:1:4560)
+    at C:\Users\USER\paas-dashboard\.next\server\chunks\ssr\src_app_login_page_1e1gbk7_3tod1.js:1:184
+    at ac (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:86792)
+    at af (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:88608)
+    at am (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:110733)
+    at ap (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:107912)
+    at ad (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:87144)
+    at af (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:88653)
+    at af (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:107252)
+    at am (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:110733)
+    at ap (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:107912)
+    at ak (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:115922)
+    at ag (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:112897)
+    at am (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:111007)
+    at ap (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:107912)
+    at af (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:101810)
+    at am (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:110733)
+    at ap (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:107912)
+    at af (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:106842)
+    at am (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:110733)
+    at ap (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:107912)
+    at ad (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:87144)
+    at af (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:88653)
+    at am (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:110733)
+    at ap (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:107912)
+    at ak (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:115922)
+    at ag (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:112897)
+    at am (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:111007)
+    at ap (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:107912)
+    at af (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:88572)
+    at am (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:110733)
+    at ap (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:107912)
+    at ad (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:87144)
+    at af (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:88653)
+    at am (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:110733)
+    at ap (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:107912)
+    at af (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:101810)
+    at am (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:110733)
+    at ap (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:107912)
+    at ad (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:87144)
+    at af (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:88653)
+    at am (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:110733)
+    at ap (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:107912)
+    at af (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:101810)
+    at am (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:110733)
+    at ap (C:\Users\USER\paas-dashboard\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.prod.js:2:107912)
+Error occurred prerendering page "/login". Read more: https://nextjs.org/docs/messages/prerender-error
+Export encountered an error on /login/page: /login, exiting the build.
